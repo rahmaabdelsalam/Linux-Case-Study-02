@@ -117,3 +117,104 @@ success
 [?2004lexit
 
 Script done on 2026-12-28 15:42:40+02:00 [COMMAND_EXIT_CODE="0"]
+Script started on 2026-12-28 18:30:34+02:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="103" LINES="36"]
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [7msudo firewall-cmd --permanent --zone=public --rem[27m[7mo[27m[7mve-service=<اسم الخدمة>[27m[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --permanent --zone=public --remo[73@ve-service=<اسم الخدمة>[7msudo firewall-cmd --permanent --zone=public --remo[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1Psudo firewall-cmd --permanent --zone=public --remove-service=<اسم الخدمة[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kdns
+[?2004l[sudo] password for rahma: 
+success
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --permanent --zone=public --remove-service=dns[K[K[K[K[K[K[K[K[K[K[Kports[K=8080/tcp
+[?2004lsuccess
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --permanent --zone=public --remove-port=8080/tcp[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K-list0[K-all
+[?2004lpublic
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: dhcpv6-client http https ssh
+  ports: 3000/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --permanent --list-all[1P --list-all[1P --list-all[1P --list-all[1P --list-all[1P --list-all[1P --list-all[1P --list-all[1P --list-all[1P --list-all[1P --list-all[1P --list-all[1P--list-all[C[C[Cpermanent --zone=public --remove-port=8080/tcp[C[C[C[C[2Pservice=dns[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ exit[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csudo firewall-cmd --permanent --zone=public --remove-service=dns[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ exit[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[root@rhel ~]# exit[12Penabled[root@rhel ~]# exitexit[Ksudo firewall-cmd --permanent --zone=public --remove-service=dns[C[C[C[Cport=8080/tcp[1P/tcp[1P/tcp[1P/tcp[1P/tcp3/tcp0/tcp0/tcp0/tcp
+[?2004lsuccess
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --permanent --zone=public --remove-port=3000/tcp[C[C[C[1P/tcp[1P/tcp[1P/tcp[1P/tcp8/tcp0/tcp8/tcp0/tcp[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[C[C[C[1P-port=8080/tcp[C[C[1P-port=8080/tcp[C[1P-port=8080/tcp[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C-p[1Port=8080/tcp[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C-po[1Prt=8080/tcp[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C-por[1Pt=8080/tcp[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ca-port=8080/tcp[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cd-port=8080/tcp[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cd-port=8080/tcp
+[?2004lsuccess
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --permanent --zone=public --add-port=8080/tcp[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cremove-port=3000/tcp[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Clist-all[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cpermanent --zone=public --remove-port=8080/tcp[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Clist-all[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: enp0s3
+  sources: 
+  services: dhcpv6-client dns http https ssh
+  ports: 3000/tcp 8080/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --list-allpermanent --zone=public --add-port=8080/tcp[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cremove-port=3000/tcp[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[9Plist-all
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004lpublic
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: dhcpv6-client http https ssh
+  ports: 8080/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --permanent --list-all[12Plist-allpermanent --zone=public --add-port=8080/tcp[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cremove-port=3000/tcp[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[9Plist-all
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Czone=public --remove-port=8080/tcp[C[C[C[C[2Pservice=dns[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ exit[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[root@rhel ~]# exitexit[Ksudo firewall-cmd --permanent --zone=public --remove-service=dns[C[C[C[Cport=8080/tcp[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[9Plist-all
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kreload
+[?2004lsuccess
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --reloadpermanent --list-all
+[?2004lpublic
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: dhcpv6-client http https ssh
+  ports: 8080/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --permanent --list-allreload[Kpermanent --list-all[12Plist-all
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: enp0s3
+  sources: 
+  services: dhcpv6-client http https ssh
+  ports: 8080/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ exit
+[?2004lexit
+
+Script done on 2026-12-28 18:35:01+02:00 [COMMAND_EXIT_CODE="0"]
