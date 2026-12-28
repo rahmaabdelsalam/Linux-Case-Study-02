@@ -1,0 +1,11 @@
+# RHEL 10 virtual machine - firewalld task (output copied from the RHEL terminal)
+
+Script started on 2026-12-28 08:33:16-07:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="178" LINES="37"]
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --add-service=http
+success
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --query-service=http
+yes
+[root@rhel ~]# exit
+exit
+
+Script done on 2026-12-28 08:34:24-07:00 [COMMAND_EXIT_CODE="0"]
