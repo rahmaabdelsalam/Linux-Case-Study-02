@@ -1,0 +1,31 @@
+# RHEL 10 virtual machine - firewalld task (output copied from the RHEL terminal)
+
+Script started on 2026-12-28 08:25:38-07:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="178" LINES="37"]
+[root@rhel ~]# sudo firewall-cmd --get-zones
+block dmz drop external home internal nm-shared public trusted work
+[root@rhel ~]# sudo firewall-cmd --get-default-zone
+trusted
+[root@rhel ~]# sudo firewall-cmd --get-active-zones
+trusted (default)
+  interfaces: enp1s0
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --list-all
+trusted (default, active)
+  target: ACCEPT
+  ingress-priority: 0
+  egress-priority: 0
+  icmp-block-inversion: no
+  interfaces: enp1s0
+  sources: 
+  services: 
+  ports: 
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[root@rhel ~]# exit
+exit
+
+Script done on 2026-12-28 08:27:28-07:00 [COMMAND_EXIT_CODE="0"]
