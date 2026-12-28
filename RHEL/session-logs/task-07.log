@@ -1,0 +1,108 @@
+# RHEL 10 virtual machine - RHEL Administration Practice (output copied from the RHEL terminal)
+
+Script started on 2026-12-28 08:51:53-07:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="203" LINES="45"]
+[root@rhel ~]# sudo firewall-cmd --get-active-zones
+trusted (default)
+  interfaces: enp1s0
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --list-all
+trusted (default, active)
+  target: ACCEPT
+  ingress-priority: 0
+  egress-priority: 0
+  icmp-block-inversion: no
+  interfaces: enp1s0
+  sources: 
+  services: 
+  ports: 
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --add-service=http
+success
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --add-service=https
+success
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --list-services
+http https
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --add-port=8080/tcp
+success
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --query-port=8080/tcp
+yes
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --list-ports
+8080/tcp
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --add-service=http --permanent
+success
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --add-service=https --permanent
+success
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --add-port=8080/tcp --permanent
+success
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --list-ports
+8080/tcp
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --list-services
+http https
+[root@rhel ~]# sudo firewall-cmd --reload
+success
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --list-all
+trusted (default, active)
+  target: ACCEPT
+  ingress-priority: 0
+  egress-priority: 0
+  icmp-block-inversion: no
+  interfaces: enp1s0
+  sources: 
+  services: http https
+  ports: 8080/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --list-all
+trusted (default, active)
+  target: ACCEPT
+  ingress-priority: 0
+  egress-priority: 0
+  icmp-block-inversion: no
+  interfaces: enp1s0
+  sources: 
+  services: http https
+  ports: 8080/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --list-all --permanent
+trusted (default)
+  target: ACCEPT
+  ingress-priority: 0
+  egress-priority: 0
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: http https
+  ports: 8080/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --query-port=8080/tcp
+yes
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --query-service=http
+yes
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --query-service=https
+yes
+[root@rhel ~]# exit
+exit
+
+Script done on 2026-12-28 08:58:41-07:00 [COMMAND_EXIT_CODE="0"]
