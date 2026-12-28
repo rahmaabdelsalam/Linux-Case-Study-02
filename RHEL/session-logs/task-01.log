@@ -1,0 +1,29 @@
+# RHEL 10 virtual machine - firewalld task (output copied from the RHEL terminal)
+
+Script started on 2026-12-28 08:18:59-07:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="178" LINES="37"]
+[root@rhel ~]# rpm -q firewalld
+firewalld-2.4.0-1.el10_1.noarch
+[root@rhel ~]# sudo systemctl status firewalld
+● firewalld.service - firewalld - dynamic firewall daemon
+     Loaded: loaded (/usr/lib/systemd/system/firewalld.service; enabled; preset: enabled)
+     Active: active (running) since Mon 2026-12-28 07:13:34 MST; 1h 5min ago
+ Invocation: 8c157942c90e4e9b9ab21a4a2028b8e1
+       Docs: man:firewalld(1)
+   Main PID: 893 (firewalld)
+      Tasks: 4 (limit: 21607)
+     Memory: 38.9M (peak: 39.2M)
+        CPU: 452ms
+     CGroup: /system.slice/firewalld.service
+             └─893 /usr/bin/python3 -sP /usr/sbin/firewalld --nofork --nopid
+
+Dec 28 07:13:32 rhel-10-2-eus systemd[1]: Starting firewalld.service - firewalld - dynamic firewall daemon...
+Dec 28 07:13:34 rhel-10-2-eus systemd[1]: Started firewalld.service - firewalld - dynamic firewall daemon.
+Dec 28 07:50:42 rhel systemd[1]: Started firewalld.service - firewalld - dynamic firewall daemon.
+[root@rhel ~]# sudo systemctl is-active firewalld
+active
+[root@rhel ~]# sudo systemctl is-enabled firewalld
+enabled
+[root@rhel ~]# exit
+exit
+
+Script done on 2026-12-28 08:19:39-07:00 [COMMAND_EXIT_CODE="0"]
