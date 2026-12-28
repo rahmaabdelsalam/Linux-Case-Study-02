@@ -1,0 +1,17 @@
+
+
+# RHEL 10 virtual machine - firewalld task (output copied from the RHEL terminal)
+
+Script started on 2026-12-28 08:37:47-07:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="178" LINES="37"]
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --add-port=8080/tcp
+success
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --query-port=8080/tcp
+yes
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --list-ports
+8080/tcp
+[root@rhel ~]# sudo firewall-cmd --zone=trusted --list-services
+http
+[root@rhel ~]# exit
+exit
+
+Script done on 2026-12-28 08:39:23-07:00 [COMMAND_EXIT_CODE="0"]
