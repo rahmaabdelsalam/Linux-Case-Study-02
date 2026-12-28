@@ -1,0 +1,119 @@
+Script started on 2026-12-28 15:35:03+02:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="91" LINES="49"]
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [7msudo firewall-cmd --get-active-zones[27msudo firewall-cmd --get-active-zones
+[?2004l[sudo] password for rahma: 
+public
+  interfaces: enp0s3
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [7msudo firewall-cmd --get-default-zone[27msudo firewall-cmd --get-default-zone
+[?2004lpublic
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [7msudo firewall-cmd --zone=public --per[27m[7mm[27m[7manent --list-all[27m[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --zone=public --permanent --list-all
+[?2004lpublic
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: dhcpv6-client dns https ssh
+  ports: 3000/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [7msudo firewall-cmd --permanent --zone=[27m[7mp[27m[7mublic --add-service=ssh[27m[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --permanent --zone=public --add-service=ssh
+[?2004l[91mWarning: ALREADY_ENABLED: ssh[00m
+success
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [7msudo firewall-cmd --permanent --zone=[27m[7mp[27m[7mublic --add-service=http[27m[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --permanent --zone=public --add-service=http
+[?2004lsuccess
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [7msudo firewall-cmd --permanent --zone=[27m[7mp[27m[7mublic --add-service=https[27m[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --permanent --zone=public --add-service=https
+[?2004l[91mWarning: ALREADY_ENABLED: https[00m
+success
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [7msudo firewall-cmd --permanent --zone=[27m[7mp[27m[7mublic --add-port=8080/tcp[27m[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --permanent --zone=public --add-port=8080/tcp
+[?2004lsuccess
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [7msudo firewall-cmd --reload[27msudo firewall-cmd --reload
+[?2004lsuccess
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [7msudo firewall-cmd --get-active-zones[27msudo firewall-cmd --get-active-zones
+[?2004lpublic
+  interfaces: enp0s3
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [7msudo firewall-cmd --zone=public --lis[27m[7mt[27m[7m-all[27m[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --zone=public --list-all
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: enp0s3
+  sources: 
+  services: dhcpv6-client dns http https ssh
+  ports: 3000/tcp 8080/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [7msudo firewall-cmd --permanent --zone=[27m[7mp[27m[7mublic --list-all[27m[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --permanent --zone=public --list-all
+[?2004lpublic
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: dhcpv6-client dns http https ssh
+  ports: 3000/tcp 8080/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [7msudo firewall-cmd --permanent --zone=[27m[7mp[27m[7mublic --query-service=ssh[27m[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --permanent --zone=public --query-service=ssh
+[?2004lyes
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [7msudo firewall-cmd --permanent --zone=[27m[7mp[27m[7mublic --query-service=http[27m[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --permanent --zone=public --query-service=http
+[?2004lyes
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [7msudo firewall-cmd --permanent --zone=[27m[7mp[27m[7mublic --query-service=https[27m[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --permanent --zone=public --query-service=https
+[?2004lyes
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [7msudo firewall-cmd --permanent --zone=[27m[7mp[27m[7mublic --query-port=8080/tcp[27m[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --permanent --zone=public --query-port=8080/tcp
+[?2004lyes
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [7msudo firewall-cmd --zone=public --que[27m[7mr[27m[7my-service=ssh[27m[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --zone=public --query-service=ssh
+[?2004lyes
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [7msudo firewall-cmd --zone=public --que[27m[7mr[27m[7my-service=http[27m[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --zone=public --query-service=http
+[?2004lyes
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [7msudo firewall-cmd --zone=public --que[27m[7mr[27m[7my-service=https[27m[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --zone=public --query-service=https
+[?2004lyes
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [7msudo firewall-cmd --zone=public --que[27m[7mr[27m[7my-port=8080/tcp[27m[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --zone=public --query-port=8080/tcp
+[?2004lyes
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [7msudo firewall-cmd --reload[27msudo firewall-cmd --reload
+[?2004lsuccess
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [7msudo firewall-cmd --zone=public --lis[27m[7mt[27m[7m-all[27m[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --zone=public --list-all
+[?2004lpublic (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: enp0s3
+  sources: 
+  services: dhcpv6-client dns http https ssh
+  ports: 3000/tcp 8080/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [7msudo firewall-cmd --permanent --zone=[27m[7mp[27m[7mublic --list-all[27m[A]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ sudo firewall-cmd --permanent --zone=public --list-all
+[?2004lpublic
+  target: default
+  icmp-block-inversion: no
+  interfaces: 
+  sources: 
+  services: dhcpv6-client dns http https ssh
+  ports: 3000/tcp 8080/tcp
+  protocols: 
+  forward: yes
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [K]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [K]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [K]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [K]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [K]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [K]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [K]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [K]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ [K]0;rahma@rahma-VM: ~/linux-case-study-02/Final-Challenge[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Final-Challenge[00m$ exit
+[?2004lexit
+
+Script done on 2026-12-28 15:42:40+02:00 [COMMAND_EXIT_CODE="0"]
