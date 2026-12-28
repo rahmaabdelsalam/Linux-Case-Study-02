@@ -1,0 +1,18 @@
+Script started on 2026-12-28 14:26:33+02:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="76" LINES="41"]
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Ubuntu[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Ubuntu[00m$ sudo d[Kfirewall-cmd --zone=public  --list-services
+[?2004l[sudo] password for rahma: 
+dhcpv6-client ssh
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Ubuntu[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Ubuntu[00m$ sudo firewall-cmd --zone=public --list-services[A]0;rahma@rahma-VM: ~/linux-case-study-02/Ubuntu[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Ubuntu[00m$ exit[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csudo firewall-cmd --zone=public --list-services[1P-services[C[C[C[C[C[C[1P-services[C[C[C[C[C[1P-services[C[C[C[C[1P-services[C[C[Ca-services[C[C[C[Cd-services[C[C[C[C[Cd-services[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C=http
+[?2004lusage: see firewall-cmd man page
+firewall-cmd: error: unrecognized arguments: --add-services=http
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Ubuntu[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Ubuntu[00m$ sudo firewall-cmd --zone=public --add-services=http[1P=http
+[?2004lsuccess
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Ubuntu[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Ubuntu[00m$ sudo firewall-cmd --zone=public --add-service=https=http[C[C[C[4Plist-services
+[?2004ldhcpv6-client http ssh
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Ubuntu[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Ubuntu[00m$ sudo firewall-cmd --zone=public --list-services[1P-services[C[C[C[C[C[C[1P-services[C[C[C[C[C[1P-services[C[C[C[C[1P-services[C[C[Cq-services[C[C[C[Cu-services[C[C[C[C[Ce-services[C[C[C[C[C[Cr-services[C[C[C[C[C[C[Cy-services[C[C[C[C[C[C[C[C[C[K=http
+[?2004lyes
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Ubuntu[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Ubuntu[00m$ exit
+[?2004lexit
+
+Script done on 2026-12-28 14:28:41+02:00 [COMMAND_EXIT_CODE="0"]
