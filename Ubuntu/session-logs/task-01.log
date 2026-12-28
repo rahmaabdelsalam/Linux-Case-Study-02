@@ -1,0 +1,32 @@
+Script started on 2026-12-28 13:56:18+02:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="76" LINES="41"]
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Ubuntu[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Ubuntu[00m$ exitdpkg -l firewalldsudo snap install remote[7Pdpkg -l firewalld
+[?2004l[?1h=Desired=Unknown/Install/Remove/Purge/Hold[m
+| Status=Not/Inst/Conf-files/Unpacked/halF-conf/Half-inst/trig-aWait/Trig-p[m[7m>[27m
+|/ Err?=(none)/Reinst-required (Status,Err: uppercase=bad)[m
+||/ Name           Version        Architecture Description[m
++++-==============-==============-============-============================[m[7m>[27m
+ii  firewalld      1.1.1-1ubuntu1 all          dynamically managed firewall[m[7m>[27m
+[7mlines 1-6/6 (END)[27m[K[K[?1l>[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Ubuntu[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Ubuntu[00m$ sudo systemctl status firewalld.service [K[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cd [A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Kd
+[?2004l[sudo] password for rahma: 
+[?1h=[0;1;32m●[0m firewalld.service - firewalld - dynamic firewall daemon[m
+     Loaded: loaded (/lib/systemd/system/firewalld.service; enabled; vendor[m[7m>[27m
+     Active: [0;1;32mactive (running)[0m since Mon 2026-12-28 12:24:56 EET; 1h 34min a[m[7m>[27m
+       Docs: man:firewalld(1)[m
+   Main PID: 642 (firewalld)[m
+      Tasks: 2 (limit: 4482)[m
+     Memory: 30.9M[m
+        CPU: 1.638s[m
+     CGroup: /system.slice/firewalld.service[m
+             └─642 /usr/bin/python3 /usr/sbin/firewalld --nofork --nopid[m
+[m
+ديس 28 12:24:54 rahma-VM systemd[1]: Starting firewalld - dynamic firewall [m[7m>[27m
+ديس 28 12:24:56 rahma-VM systemd[1]: Started firewalld - dynamic firewall d[m[7m>[27m
+[7mlines 1-13/13 (END)[27m[K[K[?1l>[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Ubuntu[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Ubuntu[00m$ systemctl is-active firewalld
+[?2004lactive
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Ubuntu[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Ubuntu[00m$ systemctl is-active firewalld[C[1P firewalld[1P firewalld[1P firewalld[1P firewalld[1P firewalld[1P firewallde firewalldm firewalld[1P firewalldn firewallda firewalldb firewalldl firewallde firewalldd firewalld
+[?2004lenabled
+[?2004h]0;rahma@rahma-VM: ~/linux-case-study-02/Ubuntu[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Ubuntu[00m$ e[K[K]0;rahma@rahma-VM: ~/linux-case-study-02/Ubuntu[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Ubuntu[00m$ [K]0;rahma@rahma-VM: ~/linux-case-study-02/Ubuntu[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Ubuntu[00m$ [K]0;rahma@rahma-VM: ~/linux-case-study-02/Ubuntu[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Ubuntu[00m$ [K]0;rahma@rahma-VM: ~/linux-case-study-02/Ubuntu[01;32mrahma@rahma-VM[00m:[01;34m~/linux-case-study-02/Ubuntu[00m$ systemctl is-enabled firewalld[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kexit
+[?2004lexit
+
+Script done on 2026-12-28 14:02:00+02:00 [COMMAND_EXIT_CODE="0"]
